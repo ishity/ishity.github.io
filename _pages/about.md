@@ -21,7 +21,7 @@ Feel free to reach out by email at Yuri.Ishitoya[at]rice.edu! ✉️
 ## News {#news}
 
 <ul class="news-list">
-  <li><span class="news-date">[11/2026]</span> Our paper "Lost in Translation? Democratizing VLAs through Language-Anchored VLM-to-VLA Adaptation" was accepted to the CoRL 2026 Workshop on Efficient Foundation Models for Real-Time Embodied AI.</li>
+  <li><span class="news-date">[11/2026]</span> <em>Lost in Translation?</em> was accepted to a CoRL 2026 workshop.</li>
   <li><span class="news-date">[10/2026]</span> Received a CoRL 2026 travel grant.</li>
   <li><span class="news-date">[09/2026]</span> <a href="https://omron-sinicx.github.io/clap/">CLAP</a> was accepted to <strong>CoRL 2026</strong>! 🎉</li>
   <li><span class="news-date">[08/2026]</span> Started my Ph.D. in Computer Science at Rice University (Vislang Lab).</li>
