@@ -55,6 +55,10 @@ Feel free to reach out by email at Yuri.Ishitoya[at]rice.edu! ✉️
   </div>
 </div>
 
+### Refereed Workshop Papers
+
+- **Ishitoya, Y.**\*, Suzuki, H.\*, Siburian, J.\*, Hamaya, M., Saito, K., Fukushima, T., Beltran-Hernandez, C. C., & Nishimura, M.\* (2026). *Lost in Translation? Democratizing VLAs through Language-Anchored VLM-to-VLA Adaptation*. CoRL 2026 Workshop on Efficient Foundation Models for Real-Time Embodied AI.
+
 ### Preprints
 
 - **Ishitoya, Y.**\*, Flores, V.\*, Yang, Z., Cascante-Bonilla, P., & Ordonez, V. (2025). *A People-centric Benchmark for Testing Vision-Language Models*. [[Draft]](https://ishity.github.io/yuriishitoya/image/apa_benchmark_draft.pdf)
